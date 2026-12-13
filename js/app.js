@@ -368,7 +368,7 @@ class App {
             <div class="card-icon-circle bg-green">📖</div>
             <div class="card-info">
               <h3>Kamus Kata Kerja</h3>
-              <p>Jelajahi 66+ kata kerja lengkap dengan arti, audio pengucapan, dan contoh.</p>
+              <p>Jelajahi 166 kata kerja lengkap dengan arti, audio pengucapan, dan contoh.</p>
             </div>
             <span class="card-arrow-pill">Buka Kamus ➔</span>
           </div>

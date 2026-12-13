@@ -16,8 +16,8 @@ Aplikasi Web Game Interaktif Pembelajaran Bahasa Inggris (Materi: **Verb 1, Verb
 - **Catatan Pelafalan Khusus Kata "Read"**: Perbedaan lafal bentuk V1 `/riːd/` dan bentuk V2 & V3 `/red/`.
 - Tombol audio pengucapan native speaker pada setiap contoh kata dan kalimat.
 
-### 2. 📖 Kamus Kata Kerja Interaktif (66+ Verbs)
-- Menampilkan 66 kata kerja lengkap dengan bentuk V1, V2, V3, arti Bahasa Indonesia, contoh kalimat, dan audio.
+### 2. 📖 Kamus Kata Kerja Interaktif (166 Verbs)
+- Menampilkan 166 kata kerja lengkap dengan bentuk V1, V2, V3, arti Bahasa Indonesia, contoh kalimat, dan audio.
 - **Pencarian Cepat**: Cari berdasarkan kata bahasa Inggris atau arti bahasa Indonesia.
 - **Filter Fleksibel**: Filter Regular Verb, Irregular Verb, atau Semua.
 - **Navigasi Alfabet (A-Z)**: Akses cepat kata kerja berdasarkan abjad.
@@ -104,7 +104,7 @@ englishverbadventure/
 └── js/
     ├── app.js                     # Main router, state global & controller aplikasi
     ├── data/
-    │   ├── verbs.js               # Database 66 kata kerja (V1, V2, V3, arti, audio, contoh)
+    │   ├── verbs.js               # Database 166 kata kerja (V1, V2, V3, arti, audio, contoh)
     │   ├── quiz-questions.js      # Bank 45 soal kuis & team battle dengan pembahasan
     │   └── sentences.js           # Bank kalimat puzzle untuk Game Sentence Builder
     └── modules/

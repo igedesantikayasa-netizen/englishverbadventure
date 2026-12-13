@@ -1,5 +1,5 @@
 // ENGLISH VERB ADVENTURE - KAMUS KATA KERJA INTERAKTIF
-// Menampilkan 66 kata kerja lengkap dengan filter, pencarian, audio V1/V2/V3, dan mode kartu / tabel
+// Menampilkan 166 kata kerja lengkap dengan filter, pencarian, audio V1/V2/V3, dan mode kartu / tabel
 
 import { VERBS_DATA } from '../data/verbs.js';
 import { sound } from './audio.js';
